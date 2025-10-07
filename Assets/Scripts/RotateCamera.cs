@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class RotateCamera : MonoBehaviour
 {
-    private float rotationSpeed = 40.0f;
+    private float rotationSpeed = 60.0f;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
