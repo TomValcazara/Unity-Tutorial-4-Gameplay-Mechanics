@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 7610536209272598618}
   - component: {fileID: 3570232533488224967}
   - component: {fileID: 6768577047066089777}
+  - component: {fileID: 7783099672869221892}
   m_Layer: 0
   m_Name: Powerup
   m_TagString: Powerup
@@ -108,3 +109,15 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.61145765, y: 0.56798404, z: 0.20063557}
   m_Center: {x: 0, y: 0.000000007450581, z: 0.0000000018626451}
+--- !u!114 &7783099672869221892
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1983854035785741174}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b03c1ed6de6e9c54f94fe38ef4e2b505, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
